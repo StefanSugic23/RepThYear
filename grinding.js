@@ -118,9 +118,10 @@ console.log(sales.length) // 365
         const numbers = salesPerMonth[month]
 
         const sum = numbers.reduce((total, number) => total + number, 0)
-        // this means that we are using the spread operator to pass the numbers array as
-        //  individual arguments to the Math.max and Math.min functions. ~
-        // This allows us to find the biggest and smallest numbers in the array.
+       // reduce is a method that takes a callback function and an initial value as arguments.
+       //  It iterates through each element in the array and applies 
+       // the callback function to accumulate a single value. 
+       // In this case, it calculates the sum of all numbers in the array.
         // total is the accumulator that keeps track of the sum of the numbers in the array.
         // number is the current number being processed in the array.
         //0 is the initial value of the accumulator,
