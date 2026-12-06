@@ -141,3 +141,30 @@ console.log(sales.length) // 365
     }
 
     console.log(statistics)
+    console.log(salesPerMonth['January'])
+
+    console.log(object.firstThree)
+
+    console.log((statistics['January'].sum) > (statistics['February'].sum))
+
+
+    console.log(Math.max(...sales))
+    console.log(Math.min(...sales))
+
+    const totalsum = sales.reduce((total, number) => total + number, 0)
+    console.log(totalsum)
+
+    console.log(Math.round(totalsum / sales.length))
+    let biggestMonth = statistics[months[0]].sum
+    for (let i=1; i<months.length; i++) {
+        
+        if (statistics[months[i]].sum > biggestMonth) {
+            biggestMonth = statistics[months[i]].sum
+        }
+
+            
+    }
+    console.log(biggestMonth)
+
+
+   
