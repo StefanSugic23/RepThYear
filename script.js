@@ -3,7 +3,6 @@ const result = document.querySelector('#result');
 const companyNameInput = document.querySelector('#companyName');
 const yearInput = document.querySelector('#year');
 const salesInput = document.querySelector('#sales');
-const downloadPdfBtn = document.querySelector('#downloadPdf');
 const entryCount = document.querySelector('#entry-count');
 const formMessage = document.querySelector('#form-message');
 
@@ -136,9 +135,18 @@ form.addEventListener('submit', (event) => {
   };
 
   currentReport = report;
-  downloadPdfBtn.disabled = false;
   renderReport(report);
 });
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[character]);
+}
 
 function showError(message) {
   formMessage.textContent = message;
