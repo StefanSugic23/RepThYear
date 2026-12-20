@@ -4,6 +4,12 @@ A browser-based application built with **HTML, CSS and JavaScript** that turns d
 
 Enter a company name, a year and the daily sales values for that year. The application organises the daily values into months, calculates monthly and yearly statistics, and lets you download the report as a PDF.
 
+## Live Demo
+
+**[Open Yearly Statistics Sales Report](https://stefansugic23.github.io/RepThYear/)**
+
+You can use the application directly in your browser without downloading the project, installing additional software or using Visual Studio Code.
+
 ## Features
 
 - Enter a company name and year.
@@ -31,39 +37,15 @@ Enter a company name, a year and the daily sales values for that year. The appli
 - JavaScript
 - [jsPDF 2.5.2](https://github.com/parallax/jsPDF) (loaded from jsDelivr CDN)
 
-## How to run the project
-
-This is a front-end project. You do not need to install Node.js or run a backend server.
-
-### Option 1: Download the project
-
-1. Open the [GitHub repository](https://github.com/StefanSugic23/RepThYear).
-2. Click the green **Code** button.
-3. Select **Download ZIP**.
-4. Extract the ZIP file to a folder on your computer.
-5. Open the extracted project folder in Visual Studio Code.
-6. If you do not already have it, install the **Live Server** extension.
-7. In VS Code, right-click `index.html` and select **Open with Live Server**.
-
-### Option 2: Clone the repository with Git
-
-If Git is installed, open a terminal and run:
-
-```bash
-git clone https://github.com/StefanSugic23/RepThYear.git
-cd RepThYear
-```
-
-Then open the folder in Visual Studio Code and launch `index.html` with Live Server.
-
 ## How to use the application
 
-1. Enter the company name.
-2. Enter the year you want to analyse.
-3. Enter the daily sales values in the **Sales** field, separated by commas.
-4. Make sure you provide exactly **365 values** for a regular year or **366 values** for a leap year.
-5. Click **Calculate** to display the monthly and yearly statistics.
-6. Click **Download PDF Report** to export the report.
+1. Open the [Live Demo](https://stefansugic23.github.io/RepThYear/).
+2. Enter the company name.
+3. Enter the year you want to analyse.
+4. Enter the daily sales values in the **Sales** field, separated by commas.
+5. Make sure you provide exactly **365 values** for a regular year or **366 values** for a leap year.
+6. Click **Calculate** to display the monthly and yearly statistics.
+7. Click **Download PDF Report** to export the report.
 
 The sales values must be entered in chronological order, starting with January 1 and ending with the last day of the selected year.
 
@@ -89,5 +71,12 @@ The application itself is started from **index.html**. The `grinding.js` file is
 
 ## Notes
 
+- The application runs directly in the browser and does not require Node.js, a backend server or a database.
 - An internet connection is required to load the jsPDF library from the jsDelivr CDN when downloading the PDF report.
-- The application runs in the browser and does not use a database or backend.
+- The project is hosted using **GitHub Pages**.
+
+## Author
+
+Stefan Sugic
+
+[GitHub Repository](https://github.com/StefanSugic23/RepThYear)
